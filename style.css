@@ -1817,3 +1817,173 @@ body {
     color: var(--neon-cyan);
     z-index: 2;
 }
+
+/* ==========================================================================
+   MOBILE & RESPONSIVE STYLES
+   ========================================================================== */
+@media (max-width: 900px) {
+    html {
+        overflow-y: auto !important;
+        height: auto !important;
+    }
+    body {
+        overflow-y: auto !important;
+        height: auto !important;
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100vw;
+        height: 60px;
+        flex-direction: row;
+        border-right: none;
+        border-bottom: 1px solid rgba(0, 240, 255, 0.12);
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        background: var(--bg-dark);
+        padding: 0 15px;
+    }
+    .sidebar-brand {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+        padding-left: 15px;
+        margin-left: 15px;
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .sidebar-nav {
+        flex-grow: 1;
+        overflow-x: auto;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .sidebar-nav ul {
+        flex-direction: row;
+        gap: 15px;
+        margin-bottom: 0;
+        padding: 0;
+    }
+    .nav-item {
+        margin-bottom: 0;
+    }
+    .sidebar-footer {
+        display: none;
+    }
+    .main-content {
+        margin-left: 0;
+        margin-top: 60px;
+        width: 100vw;
+        height: auto !important;
+        overflow-y: visible !important;
+    }
+    .page-section {
+        height: auto !important;
+        min-height: calc(100vh - 60px);
+        padding: 20px 15px 120px 15px;
+    }
+    .chapter-badge-bar {
+        position: relative;
+        top: 0;
+        right: 0;
+        justify-content: center;
+        margin-bottom: 20px;
+        width: 100%;
+    }
+    .section-title {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+    .section-subtitle {
+        font-size: 13px;
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+    .project-sections-grid, .project-sections-grid.grid-2-col {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .project-section-card {
+        grid-column: span 1 !important;
+        padding: 12px;
+    }
+    .dashboard-layout {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .dashboard-details-panel {
+        padding-left: 0;
+        border-left: none;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+    .floating-side-gallery {
+        display: none;
+    }
+    .bottom-pagination {
+        bottom: 15px;
+        background: rgba(2, 4, 9, 0.9);
+        padding: 10px 20px;
+        border-radius: 20px;
+        border: 1px solid rgba(0, 240, 255, 0.2);
+    }
+    .arrow-navigation {
+        bottom: 15px;
+        right: 15px;
+        background: rgba(2, 4, 9, 0.9);
+        border-radius: 20px;
+    }
+    .nav-arrow {
+        width: 35px;
+        height: 35px;
+    }
+    .page-number-tag {
+        bottom: 65px;
+    }
+    .toc-grid {
+        grid-template-columns: 1fr;
+    }
+    .stat-cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .timeline {
+        padding-right: 20px;
+    }
+    .timeline-node {
+        width: calc(100% - 30px);
+    }
+    .roadmap-path {
+        flex-direction: column;
+        align-items: center;
+    }
+    .roadmap-node {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .roadmap-line {
+        width: 2px;
+        height: 30px;
+        margin: 10px 0;
+    }
+    /* Intro specific */
+    .intro-title {
+        font-size: 32px;
+    }
+    .intro-subtitle {
+        font-size: 16px;
+    }
+    .book-author-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .author-image-wrapper {
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+}
