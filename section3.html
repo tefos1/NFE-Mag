@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القسم الثالث: المشاريع التربوية السنوية | مختبر التربية غير المنهجية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Inline styles to support multi-grid for 9 items -->
+    <style>
+        .projects-9-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 25px;
+        }
+        @media (max-width: 992px) {
+            .projects-9-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .projects-9-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .proj-9-item {
+            padding: 15px;
+            text-align: right;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .proj-9-num {
+            width: 28px;
+            height: 28px;
+            background: rgba(0, 240, 255, 0.1);
+            border: 1px solid var(--neon-cyan);
+            color: var(--neon-cyan);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: monospace;
+            font-size: 13px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .proj-9-item h4 {
+            font-family: var(--font-cairo);
+            font-size: 13.5px;
+            font-weight: 700;
+        }
+        .proj-9-item a {
+            margin-right: auto;
+            color: var(--neon-teal);
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-progress-bar-container">
+        <div class="page-progress-fill"></div>
+    </div>
+
+    <div class="cyber-glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-grid"></div>
+    </div>
+
+    <!-- Left Vertical Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-logo"><i data-lucide="sparkles"></i></div>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item" data-tooltip="الرئيسية"><a href="index.html"><i data-lucide="book-open"></i></a></li>
+                <li class="nav-item" data-tooltip="الفهرس والمقدمة"><a href="toc.html"><i data-lucide="list"></i></a></li>
+                <li class="nav-item" data-tooltip="المنتجات الرقمية"><a href="section1.html"><i data-lucide="cpu"></i></a></li>
+                <li class="nav-item" data-tooltip="مشاريع التخرج"><a href="section2.html"><i data-lucide="layout-grid"></i></a></li>
+                <li class="nav-item active" data-tooltip="المشاريع السنوية"><a href="section3.html"><i data-lucide="calendar"></i></a></li>
+                <li class="nav-item" data-tooltip="الأثر والإنجاز"><a href="section4.html"><i data-lucide="bar-chart-3"></i></a></li>
+                <li class="nav-item" data-tooltip="الرؤية المستقبلية"><a href="section5.html"><i data-lucide="compass"></i></a></li>
+                <li class="nav-item" data-tooltip="الخاتمة"><a href="conclusion.html"><i data-lucide="flag"></i></a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-line"></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section class="page-section">
+            <div class="chapter-badge-bar">
+                <span class="chapter-number">القسم الثالث</span>
+                <span class="chapter-title">المشاريع التربوية السنوية</span>
+            </div>
+
+            <div class="section-container">
+                <div class="section-intro-card glass-card" style="padding: 35px;">
+                    <div class="intro-icon" style="color: var(--neon-orange); filter: drop-shadow(0 0 12px rgba(255, 123, 0, 0.3));"><i data-lucide="calendar"></i></div>
+                    <h3>رحلة التحول والتمكين القيمي الميداني</h3>
+                    <p>
+                        يمثل هذا القسم مسار التحول التربوي الذي خاضه الطلبة خلال العام الأكاديمي، حيث تُعرض المشاريع بوصفها مراحل مترابطة ضمن رحلة تعلم متدرجة تبدأ ببناء الوعي الذاتي وتنتهي بالمشاركة الفاعلة في التنمية المجتمعية وصناعة الأثر.
+                    </p>
+
+                    <!-- Nine project slots grid -->
+                    <div class="projects-9-grid">
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">01</span><h4>الهوية الشخصية</h4><a href="project3_1.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">02</span><h4>رحلة اكتشاف الذات</h4><a href="project3_2.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">03</span><h4>اكتشف… عبّر… أثّر</h4><a href="project3_3.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">04</span><h4>قائد تحت الضغط</h4><a href="project3_4.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">05</span><h4>بوصلة المستقبل</h4><a href="project3_5.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">06</span><h4>الوعي بالسوشال ميديا</h4><a href="project3_6.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">07</span><h4>وقت الفراغ</h4><a href="project3_7.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">08</span><h4>أثر</h4><a href="project3_8.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                        <div class="proj-9-item glass-card"><span class="proj-9-num">09</span><h4>تعزيز ثقافة السلام</h4><a href="project3_9.html">استكشف <i data-lucide="chevron-left" style="width:12px; height:12px; vertical-align:middle;"></i></a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="page-number-tag"></div>
+    <div class="bottom-pagination">
+        <div class="dots-wrapper">
+            <a href="index.html" class="pagination-dot"></a>
+            <a href="toc.html" class="pagination-dot"></a>
+            <a href="section1.html" class="pagination-dot"></a>
+            <a href="section2.html" class="pagination-dot"></a>
+            <a href="section3.html" class="pagination-dot active"></a>
+            <a href="section4.html" class="pagination-dot"></a>
+            <a href="section5.html" class="pagination-dot"></a>
+            <a href="conclusion.html" class="pagination-dot"></a>
+        </div>
+    </div>
+
+    <div class="arrow-navigation">
+        <a href="project2_3.html" class="nav-arrow prev-arrow"><i data-lucide="chevron-right"></i></a>
+        <a href="project3_1.html" class="nav-arrow next-arrow"><i data-lucide="chevron-left"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخاتمة | مختبر التربية غير المنهجية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .closing-journey {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 100%;
+            max-width: 800px;
+            margin: 40px auto 0 auto;
+            position: relative;
+        }
+        .closing-journey::before {
+            content: '';
+            position: absolute;
+            top: 25px;
+            right: 0;
+            left: 0;
+            height: 1px;
+            background: linear-gradient(90deg, var(--neon-cyan) 0%, var(--neon-teal) 100%);
+            z-index: 1;
+            opacity: 0.3;
+        }
+        .journey-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+            width: 18%;
+        }
+        .step-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #020712;
+            border: 2px solid var(--neon-cyan);
+            color: var(--neon-cyan);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 12px rgba(0, 240, 255, 0.15);
+            margin-bottom: 10px;
+            transition: all 0.3s ease;
+        }
+        .journey-step:hover .step-circle {
+            transform: scale(1.08);
+            background: var(--neon-cyan);
+            color: #000;
+            box-shadow: 0 0 15px var(--neon-cyan);
+        }
+        .journey-step:nth-child(even) .step-circle {
+            border-color: var(--neon-teal);
+            color: var(--neon-teal);
+            box-shadow: 0 0 12px rgba(0, 255, 204, 0.15);
+        }
+        .journey-step:nth-child(even):hover .step-circle {
+            background: var(--neon-teal);
+            color: #000;
+            box-shadow: 0 0 15px var(--neon-teal);
+        }
+        .step-circle i {
+            width: 20px;
+            height: 20px;
+        }
+        .journey-step span {
+            font-family: var(--font-cairo);
+            font-size: 13px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-progress-bar-container">
+        <div class="page-progress-fill"></div>
+    </div>
+
+    <div class="cyber-glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-grid"></div>
+    </div>
+
+    <!-- Left Vertical Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-logo"><i data-lucide="sparkles"></i></div>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item" data-tooltip="الرئيسية"><a href="index.html"><i data-lucide="book-open"></i></a></li>
+                <li class="nav-item" data-tooltip="الفهرس والمقدمة"><a href="toc.html"><i data-lucide="list"></i></a></li>
+                <li class="nav-item" data-tooltip="المنتجات الرقمية"><a href="section1.html"><i data-lucide="cpu"></i></a></li>
+                <li class="nav-item" data-tooltip="مشاريع التخرج"><a href="section2.html"><i data-lucide="layout-grid"></i></a></li>
+                <li class="nav-item" data-tooltip="المشاريع السنوية"><a href="section3.html"><i data-lucide="calendar"></i></a></li>
+                <li class="nav-item" data-tooltip="الأثر والإنجاز"><a href="section4.html"><i data-lucide="bar-chart-3"></i></a></li>
+                <li class="nav-item" data-tooltip="الرؤية المستقبلية"><a href="section5.html"><i data-lucide="compass"></i></a></li>
+                <li class="nav-item active" data-tooltip="الخاتمة"><a href="conclusion.html"><i data-lucide="flag"></i></a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-line"></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section class="page-section">
+            <div class="chapter-badge-bar">
+                <span class="chapter-number">خاتمة</span>
+                <span class="chapter-title">الرحلة التراكمية</span>
+            </div>
+
+            <div class="section-container">
+                <div class="dedication-card glass-card" style="max-width: 900px; padding: 45px 50px;">
+                    <div class="dedication-icon" style="color: var(--neon-teal);"><i data-lucide="flag"></i></div>
+                    <h2 class="dedication-title teal-neon-text">خاتمة مؤسسية</h2>
+                    <p class="dedication-text" style="font-size: 15px; font-style: normal; line-height: 1.8; text-align: justify; margin-bottom: 30px;">
+                        تؤكد مشاريع ومخرجات "مختبر التربية غير المنهجية والتكنولوجيا التعليمية" للعام الأكاديمي 2025–2026 أن مسار التعلم والابتكار ليس نهاية المطاف، بل تشكل مرحلة هامة ضمن عملية تنموية تراكمية مستمرة تسهم في إعداد قادة شباب مؤهلين رقمياً وقيمياً. لقد أثبت طلبتنا قدرتهم على تحويل الأفكار إلى حلول ذكية تلامس احتياجات المجتمع وتصنع أثراً مستداماً للأفراد والمجموعات.
+                    </p>
+
+                    <!-- Large quote area -->
+                    <div class="glass-card" style="padding: 20px 30px; border-color: rgba(0, 240, 255, 0.2); background: rgba(0, 240, 255, 0.02); margin: 25px 0;">
+                        <p style="font-family: var(--font-cairo); font-size: 16px; font-weight: 700; color: var(--neon-cyan); line-height: 1.6;">
+                            "التعلم الحقيقي ليس حشو العقول بالمعلومات، بل تمكينها بأدوات صناعة الأثر وصيانة الإنسان."
+                        </p>
+                    </div>
+
+                    <!-- Visual closing journey -->
+                    <h3 style="font-family: var(--font-cairo); font-size: 16px; font-weight: 700; margin-top: 30px;">مسار التحول التكاملي للكتاب</h3>
+                    <div class="closing-journey">
+                        <div class="journey-step"><div class="step-circle"><i data-lucide="eye"></i></div><span>الرؤية</span></div>
+                        <div class="journey-step"><div class="step-circle"><i data-lucide="cpu"></i></div><span>التطبيق</span></div>
+                        <div class="journey-step"><div class="step-circle"><i data-lucide="bar-chart-3"></i></div><span>النتائج</span></div>
+                        <div class="journey-step"><div class="step-circle"><i data-lucide="heart"></i></div><span>الأثر</span></div>
+                        <div class="journey-step"><div class="step-circle"><i data-lucide="compass"></i></div><span>المستقبل</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="page-number-tag"></div>
+    <div class="bottom-pagination">
+        <div class="dots-wrapper">
+            <a href="index.html" class="pagination-dot"></a>
+            <a href="toc.html" class="pagination-dot"></a>
+            <a href="section1.html" class="pagination-dot"></a>
+            <a href="section2.html" class="pagination-dot"></a>
+            <a href="section3.html" class="pagination-dot"></a>
+            <a href="section4.html" class="pagination-dot"></a>
+            <a href="section5.html" class="pagination-dot"></a>
+            <a href="conclusion.html" class="pagination-dot active"></a>
+        </div>
+    </div>
+
+    <div class="arrow-navigation">
+        <a href="section5.html" class="nav-arrow prev-arrow"><i data-lucide="chevron-right"></i></a>
+        <a href="#" class="nav-arrow next-arrow" style="opacity: 0.3; pointer-events: none;"><i data-lucide="chevron-left"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

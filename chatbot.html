@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الشات بوت التربوي | مجلة الإبداع الرقمي</title>
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Futuristic Blur Lights & Elements -->
+    <div class="cyber-glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="glow-grid"></div>
+        <div class="glowing-stylus-container">
+            <div class="stylus-body">
+                <div class="stylus-tip"></div>
+                <div class="stylus-ring ring-1"></div>
+                <div class="stylus-ring ring-2"></div>
+                <div class="stylus-light"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Left Vertical Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-logo">
+                <i data-lucide="sparkles"></i>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item" data-page="index.html" data-tooltip="الرئيسية">
+                    <a href="index.html"><i data-lucide="book-open"></i></a>
+                </li>
+                <li class="nav-item" data-page="about.html" data-tooltip="عن المختبر">
+                    <a href="about.html"><i data-lucide="flask-conical"></i></a>
+                </li>
+                <li class="nav-item" data-page="projects.html" data-tooltip="مشاريع الطلاب">
+                    <a href="projects.html"><i data-lucide="layout-grid"></i></a>
+                </li>
+                <li class="nav-item active" data-page="chatbot.html" data-tooltip="الشات بوت التربوي">
+                    <a href="chatbot.html"><i data-lucide="bot"></i></a>
+                </li>
+                <li class="nav-item" data-page="library.html" data-tooltip="المكتبة الرقمية">
+                    <a href="library.html"><i data-lucide="library"></i></a>
+                </li>
+                <li class="nav-item" data-page="achievements.html" data-tooltip="الإنجازات">
+                    <a href="achievements.html"><i data-lucide="award"></i></a>
+                </li>
+                <li class="nav-item" data-page="gallery.html" data-tooltip="معرض الصور">
+                    <a href="gallery.html"><i data-lucide="image"></i></a>
+                </li>
+                <li class="nav-item" data-page="contact.html" data-tooltip="التواصل">
+                    <a href="contact.html"><i data-lucide="mail"></i></a>
+                </li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-line"></div>
+        </div>
+    </aside>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+        <section id="chatbot" class="page-section">
+            <div class="section-container">
+                <span class="section-badge">مساعد ذكي</span>
+                <h2 class="section-title"><span class="cyan-neon-text">الشات بوت</span> التربوي</h2>
+                <p class="section-subtitle text-center">مساعدك الذكي للتفاعل مع المناهج والمشاريع التعليمية وتلقي الدعم الفوري</p>
+                
+                <div class="chatbot-container glass-card">
+                    <!-- Robot Hologram Display -->
+                    <div class="chatbot-hologram">
+                        <div class="bot-hologram-visual">
+                            <div class="bot-head animate-float">
+                                <div class="bot-eyes"><span class="eye left"></span><span class="eye right"></span></div>
+                                <div class="bot-mouth"></div>
+                            </div>
+                            <div class="hologram-base"></div>
+                            <div class="hologram-glow"></div>
+                        </div>
+                        <div class="bot-specs">
+                            <h3>المعالج الذكي EduBot</h3>
+                            <div class="spec-row"><span>إصدار النظام:</span><span class="cyan-neon-text">v2.5-AI</span></div>
+                            <div class="spec-row"><span>حالة الاتصال:</span><span class="online-status"><span class="pulse-dot"></span> متصل</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Interface -->
+                    <div class="chat-interface">
+                        <div class="chat-header">
+                            <div class="chat-title">
+                                <i data-lucide="bot" class="cyan-neon-text"></i>
+                                <span>غرفة المحادثة التفاعلية</span>
+                            </div>
+                        </div>
+                        <div class="chat-messages" id="chat-messages">
+                            <div class="msg bot-msg">
+                                <div class="msg-avatar"><i data-lucide="bot"></i></div>
+                                <div class="msg-bubble">
+                                    <p>أهلاً بك في مختبر التكنولوجيا التعليمية! أنا مساعدك الذكي. كيف يمكنني مساعدتك اليوم؟</p>
+                                    <div class="chat-suggestions">
+                                        <button class="suggest-btn" onclick="sendSuggestion('ما هو مختبر التربية اللامنهجية؟')">ما هو المختبر؟</button>
+                                        <button class="suggest-btn" onclick="sendSuggestion('تصفح مشاريع الطلاب الجديدة')">مشاريع الطلاب</button>
+                                        <button class="suggest-btn" onclick="sendSuggestion('كيف يمكنني الانضمام إليكم؟')">كيفية الانضمام</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chat-input-area">
+                            <input type="text" id="chat-input" placeholder="اكتب سؤالك هنا عن مشاريعنا أو أهدافنا..." onkeypress="handleChatKey(event)">
+                            <button id="chat-send-btn" onclick="sendChatMessage()"><i data-lucide="send"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Navigation / Pagination Slider Dots -->
+    <div class="bottom-pagination">
+        <div class="dots-wrapper">
+            <a href="index.html" class="pagination-dot" data-index="0" aria-label="الصفحة 1"></a>
+            <a href="about.html" class="pagination-dot" data-index="1" aria-label="الصفحة 2"></a>
+            <a href="projects.html" class="pagination-dot" data-index="2" aria-label="الصفحة 3"></a>
+            <a href="chatbot.html" class="pagination-dot active" data-index="3" aria-label="الصفحة 4"></a>
+            <a href="library.html" class="pagination-dot" data-index="4" aria-label="الصفحة 5"></a>
+            <a href="achievements.html" class="pagination-dot" data-index="5" aria-label="الصفحة 6"></a>
+            <a href="gallery.html" class="pagination-dot" data-index="6" aria-label="الصفحة 7"></a>
+            <a href="contact.html" class="pagination-dot" data-index="7" aria-label="الصفحة 8"></a>
+        </div>
+    </div>
+
+    <!-- Arrow Navigation Buttons (Bottom Right) -->
+    <div class="arrow-navigation">
+        <a href="projects.html" class="nav-arrow prev-arrow" aria-label="السابق">
+            <i data-lucide="chevron-right"></i>
+        </a>
+        <a href="library.html" class="nav-arrow next-arrow" aria-label="التالي">
+            <i data-lucide="chevron-left"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

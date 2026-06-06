@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مختبر NFE AI Lab | مختبر التربية غير المنهجية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Inline page layout overrides to support split dashboard -->
+    <style>
+        .split-layout {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 25px;
+            align-items: start;
+        }
+        .project-scroll-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding-right: 5px;
+        }
+        .chatbot-container {
+            position: sticky;
+            top: 20px;
+            min-height: 540px;
+            height: calc(100vh - 240px);
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-progress-bar-container">
+        <div class="page-progress-fill"></div>
+    </div>
+
+    <div class="cyber-glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-grid"></div>
+    </div>
+
+    <!-- Left Vertical Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-logo"><i data-lucide="sparkles"></i></div>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item" data-tooltip="الرئيسية"><a href="index.html"><i data-lucide="book-open"></i></a></li>
+                <li class="nav-item" data-tooltip="الفهرس والمقدمة"><a href="toc.html"><i data-lucide="list"></i></a></li>
+                <li class="nav-item active" data-tooltip="المنتجات الرقمية"><a href="section1.html"><i data-lucide="cpu"></i></a></li>
+                <li class="nav-item" data-tooltip="مشاريع التخرج"><a href="section2.html"><i data-lucide="layout-grid"></i></a></li>
+                <li class="nav-item" data-tooltip="المشاريع السنوية"><a href="section3.html"><i data-lucide="calendar"></i></a></li>
+                <li class="nav-item" data-tooltip="الأثر والإنجاز"><a href="section4.html"><i data-lucide="bar-chart-3"></i></a></li>
+                <li class="nav-item" data-tooltip="الرؤية المستقبلية"><a href="section5.html"><i data-lucide="compass"></i></a></li>
+                <li class="nav-item" data-tooltip="الخاتمة"><a href="conclusion.html"><i data-lucide="flag"></i></a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-line"></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section class="page-section">
+            <div class="chapter-badge-bar">
+                <span class="chapter-number">القسم الأول</span>
+                <span class="chapter-title">المشروع الثاني: NFE AI Lab</span>
+            </div>
+
+            <div class="section-container">
+                <h2 class="section-title">مختبر <span class="cyan-neon-text">NFE AI Lab</span></h2>
+                <div class="dashboard-layout">
+                    <!-- Right Column: Details Panel with Tabs -->
+                    <div class="dashboard-details-panel">
+                        <!-- Navigation Tabs -->
+                        <div class="dashboard-tabs">
+                            <button class="tab-btn active" data-tab="tab-intro">
+                                <i data-lucide="info"></i>
+                                <span>التعريف والرسالة</span>
+                            </button>
+                            <button class="tab-btn" data-tab="tab-goals">
+                                <i data-lucide="target"></i>
+                                <span>الأهداف والأثر</span>
+                            </button>
+                            <button class="tab-btn" data-tab="tab-future">
+                                <i data-lucide="compass"></i>
+                                <span>الابتكار والمستقبل</span>
+                            </button>
+                        </div>
+
+                        <!-- Tab Contents -->
+                        <div class="dashboard-tab-content">
+                            <!-- Tab 1: التعريف والرسالة -->
+                            <div class="tab-panel active" id="tab-intro">
+                                <div class="dashboard-card glass-card">
+                                    <h4><i data-lucide="info"></i> مقدمة المختبر</h4>
+                                    <p>منصة رقمية أكاديمية تجمع مشاريع المساعدين الذكيين (Chatbots) التي طوّرها طلبة التربية غير المنهجية لمعالجة قضايا مجتمعية وتنموية متنوعة.</p>
+                                </div>
+                                <div class="dashboard-card glass-card">
+                                    <h4><i data-lucide="eye"></i> الرؤية والأفق</h4>
+                                    <p>تخريج جيل من المبتكرين التربويين القادرين على تصميم حلول للذكاء الاصطناعي موجهة مباشرة لتلبية الاحتياجات الإنسانية.</p>
+                                </div>
+                                <div class="dashboard-card glass-card">
+                                    <h4><i data-lucide="alert-triangle"></i> التحدي والمشكلة</h4>
+                                    <p>صعوبة وصول الشباب إلى مشورات وحلول تربوية سريعة وموثوقة لمعالجة قضايا الهوية، والتوجيه الذاتي، واستغلال أوقات الفراغ.</p>
+                                </div>
+                                <div class="dashboard-card glass-card">
+                                    <h4><i data-lucide="users"></i> الفئة المستهدفة</h4>
+                                    <p>طلبة المدارس والجامعات، وأخصائيو التوجيه التربوي والنفسي، والمؤسسات الشبابية المعنية بالتأهيل والتدريب.</p>
+                                </div>
+                            </div>
+
+                            <!-- Tab 2: الأهداف والأثر -->
+                            <div class="tab-panel" id="tab-goals">
+                                <div class="dashboard-card glass-card">
+                                    <h4><i data-lucide="target"></i> أهداف المختبر</h4>
+                                    <p>إتاحة مساحة تجريبية عملية للطلبة لبناء وتجربة الـ Chatbots، ونشر وتوثيق المساعدين الأذكياء الصالحين للاستخدام العام.</p>
+                                </div>
+                                <div class="dashboard-card glass-card">
+                                    <h4><i data-lucide="book-open"></i> القيمة التربوية</h4>
+                                    <p>تعزيز التعلم النشط وتطبيق علوم الحوسبة والذكاء الاصطناعي في إيجاد أجوبة قيمية ووجدانية تدعم شخصية الشباب.</p>
+                                </div>
+                                <div class="dashboard-card glass-card" style="grid-column: span 2;">
+                                    <h4><i data-lucide="trending-up"></i> الأثر المتوقع والمستدام</h4>
+                                    <p>بناء أكثر من 15 مساعداً ذكياً في العام، وتوفير نافذة إرشاد فوري للآلاف من طالبي المشورة الرقمية في الأوساط التنموية والتعليمية.</p>
+                                </div>
+                            </div>
+
+                            <!-- Tab 3: الابتكار والمستقبل -->
+                            <div class="tab-panel single-col" id="tab-future">
+                                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                                    <div class="dashboard-card glass-card">
+                                        <h4><i data-lucide="cpu"></i> الابتكار الرقمي</h4>
+                                        <p>تطوير مكتبة برمجية موحدة تدعم صياغة قنوات محادثة ذكية وتدريبها بنظم متخصصة باللغة العربية الفصحى.</p>
+                                    </div>
+                                    <div class="dashboard-card glass-card">
+                                        <h4><i data-lucide="compass"></i> آفاق التطوير</h4>
+                                        <p>توسيع المختبر ليشمل معمل ابتكار مادي لتجربة المساعدين عبر أجهزة لوحية وتفاعلية في المدارس الشريكة.</p>
+                                    </div>
+                                </div>
+                                <div class="transition-analysis-card" style="margin-top: 0; padding: 15px 20px;">
+                                    <div class="analysis-icon"><i data-lucide="activity"></i></div>
+                                    <p style="font-size:12.5px; line-height:1.5;">
+                                        <strong>فقرة تحليلية انتقالية:</strong> من خلال توفير منصة المساعدين الذكيين NFE AI Lab، يستطيع الطلبة تجربة صياغة الحوارات والحلول الفورية لمشاكل الشباب، مما يوفر رصيداً معلوماتياً يغذي المكتبة المعرفية الرقمية في المبادرة اللاحقة.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Left Column: Interactive Chatbot & Live Link -->
+                    <div class="dashboard-interactive-panel glass-card" style="height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding: 20px; box-sizing: border-box;">
+                        
+                        <!-- Chat Area (Compact and Integrated) -->
+                        <div class="chat-interface" style="display: flex; flex-direction: column; flex-grow: 1; min-height: 320px; background: rgba(2, 6, 12, 0.2); border-radius: 12px; border: 1px solid rgba(0, 240, 255, 0.08); overflow: hidden; margin-bottom: 12px;">
+                            <!-- Compact Chat Header -->
+                            <div class="chat-header" style="display: flex; align-items: center; gap: 12px; padding: 10px 15px; background: rgba(0, 240, 255, 0.04); border-bottom: 1px solid rgba(0, 240, 255, 0.12);">
+                                <div class="bot-avatar-compact" style="position: relative; width: 32px; height: 32px; background: rgba(0, 240, 255, 0.1); border: 1px solid var(--neon-cyan); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--neon-cyan); flex-shrink: 0;">
+                                    <i data-lucide="bot" style="width: 16px; height: 16px;"></i>
+                                    <span class="pulse-dot" style="position: absolute; bottom: 0; right: 0; width: 8px; height: 8px; background: var(--neon-teal); border-radius: 50%; border: 1.5px solid var(--bg-dark); box-shadow: 0 0 5px var(--neon-teal);"></span>
+                                </div>
+                                <div style="display: flex; flex-direction: column; text-align: right; flex-grow: 1;">
+                                    <h4 style="font-family: var(--font-cairo); font-size: 13px; font-weight: 700; color: var(--text-main); margin: 0;">مساعد EduBot الذكي</h4>
+                                    <span style="font-size: 10px; color: var(--text-muted); margin-top: 2px;">معالج تفاعلي متصل v2.5-AI</span>
+                                </div>
+                            </div>
+
+                            <div class="chat-messages" id="chat-messages" style="flex-grow: 1; overflow-y: auto; padding: 12px; font-size: 12.5px; display: flex; flex-direction: column; gap: 10px; max-height: 240px;">
+                                <div class="msg bot-msg">
+                                    <div class="msg-avatar" style="width:24px; height:24px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:rgba(0,240,255,0.1); border:1px solid var(--neon-cyan);"><i data-lucide="bot" style="width:12px; height:12px;"></i></div>
+                                    <div class="msg-bubble" style="padding: 8px 12px; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.05); border-radius:8px; margin-right:8px;">
+                                        <p style="margin:0;">أهلاً بك في منصة NFE AI Lab! كيف يمكنني مساعدتك اليوم؟</p>
+                                        <div class="chat-suggestions" style="margin-top: 8px; display:flex; gap:6px; flex-wrap:wrap;">
+                                            <button class="suggest-btn" style="font-size:10px; padding: 2px 8px; background:rgba(0,240,255,0.05); border:1px solid rgba(0,240,255,0.15); border-radius:4px; color:var(--neon-cyan); cursor:pointer;" onclick="sendSuggestion('ما هو مختبر التربية غير المنهجية؟')">ما هو المختبر؟</button>
+                                            <button class="suggest-btn" style="font-size:10px; padding: 2px 8px; background:rgba(0,240,255,0.05); border:1px solid rgba(0,240,255,0.15); border-radius:4px; color:var(--neon-cyan); cursor:pointer;" onclick="sendSuggestion('ما هو رفيق؟')">ما هو رفيق؟</button>
+                                            <button class="suggest-btn" style="font-size:10px; padding: 2px 8px; background:rgba(0,240,255,0.05); border:1px solid rgba(0,240,255,0.15); border-radius:4px; color:var(--neon-cyan); cursor:pointer;" onclick="sendSuggestion('مستقبل المشروع')">المستقبل</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="chat-input-area" style="padding: 10px; border-top:1px solid rgba(255,255,255,0.05); display:flex; gap:8px;">
+                                <input type="text" id="chat-input" style="padding: 6px 12px; font-size:12px; flex-grow:1; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.08); border-radius:6px; color:#fff;" placeholder="اكتب سؤالك هنا..." onkeypress="handleChatKey(event)">
+                                <button id="chat-send-btn" style="width:32px; height:32px; background:var(--neon-cyan); border:none; border-radius:6px; display:flex; align-items:center; justify-content:center; cursor:pointer;" onclick="sendChatMessage()"><i data-lucide="send" style="width:14px; height:14px; color:#000;"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Live web application link -->
+                        <div style="text-align: center; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 10px;">
+                            <a href="https://nfe-ai-lab-leas.vercel.app/#gallery" target="_blank" class="live-btn" style="font-size: 11px; padding: 8px 16px; width: 100%; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+                                <i data-lucide="external-link" style="width:12px; height:12px;"></i> تشغيل مختبر NFE AI Lab على الويب
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="page-number-tag"></div>
+    <div class="bottom-pagination">
+        <div class="dots-wrapper">
+            <a href="index.html" class="pagination-dot"></a>
+            <a href="toc.html" class="pagination-dot"></a>
+            <a href="section1.html" class="pagination-dot active"></a>
+            <a href="section2.html" class="pagination-dot"></a>
+            <a href="section3.html" class="pagination-dot"></a>
+            <a href="section4.html" class="pagination-dot"></a>
+            <a href="section5.html" class="pagination-dot"></a>
+            <a href="conclusion.html" class="pagination-dot"></a>
+        </div>
+    </div>
+
+    <div class="arrow-navigation">
+        <a href="project1_1.html" class="nav-arrow prev-arrow"><i data-lucide="chevron-right"></i></a>
+        <a href="project1_3.html" class="nav-arrow next-arrow"><i data-lucide="chevron-left"></i></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

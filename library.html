@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المكتبة الرقمية | مجلة الإبداع الرقمي</title>
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Futuristic Blur Lights & Elements -->
+    <div class="cyber-glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="glow-grid"></div>
+        <div class="glowing-stylus-container">
+            <div class="stylus-body">
+                <div class="stylus-tip"></div>
+                <div class="stylus-ring ring-1"></div>
+                <div class="stylus-ring ring-2"></div>
+                <div class="stylus-light"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Left Vertical Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-logo">
+                <i data-lucide="sparkles"></i>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="nav-item" data-page="index.html" data-tooltip="الرئيسية">
+                    <a href="index.html"><i data-lucide="book-open"></i></a>
+                </li>
+                <li class="nav-item" data-page="about.html" data-tooltip="عن المختبر">
+                    <a href="about.html"><i data-lucide="flask-conical"></i></a>
+                </li>
+                <li class="nav-item" data-page="projects.html" data-tooltip="مشاريع الطلاب">
+                    <a href="projects.html"><i data-lucide="layout-grid"></i></a>
+                </li>
+                <li class="nav-item" data-page="chatbot.html" data-tooltip="الشات بوت التربوي">
+                    <a href="chatbot.html"><i data-lucide="bot"></i></a>
+                </li>
+                <li class="nav-item active" data-page="library.html" data-tooltip="المكتبة الرقمية">
+                    <a href="library.html"><i data-lucide="library"></i></a>
+                </li>
+                <li class="nav-item" data-page="achievements.html" data-tooltip="الإنجازات">
+                    <a href="achievements.html"><i data-lucide="award"></i></a>
+                </li>
+                <li class="nav-item" data-page="gallery.html" data-tooltip="معرض الصور">
+                    <a href="gallery.html"><i data-lucide="image"></i></a>
+                </li>
+                <li class="nav-item" data-page="contact.html" data-tooltip="التواصل">
+                    <a href="contact.html"><i data-lucide="mail"></i></a>
+                </li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sidebar-line"></div>
+        </div>
+    </aside>
+
+    <!-- Main Content Wrapper -->
+    <main class="main-content">
+        <section id="library" class="page-section">
+            <div class="section-container">
+                <span class="section-badge">مصادر وموارد</span>
+                <h2 class="section-title">المكتبة <span class="cyan-neon-text">الرقمية</span></h2>
+                <p class="section-subtitle text-center">بوابة الموارد والأدلة والبحوث التربوية الداعمة للتعلم اللامنهجي</p>
+                
+                <div class="library-controls glass-card">
+                    <div class="search-box">
+                        <i data-lucide="search" class="search-icon"></i>
+                        <input type="text" placeholder="ابحث عن كتب، أدلة، أو أوراق بحثية...">
+                    </div>
+                    <div class="filter-chips">
+                        <button class="chip active">الكل</button>
+                        <button class="chip">كتب رقمية</button>
+                        <button class="chip">أدلة إرشادية</button>
+                        <button class="chip">أبحاث ودراسات</button>
+                        <button class="chip">أدوات تفاعلية</button>
+                    </div>
+                </div>
+
+                <div class="library-grid">
+                    <!-- Book 1 -->
+                    <div class="book-card glass-card">
+                        <div class="book-cover">
+                            <i data-lucide="book" class="book-icon"></i>
+                            <div class="book-badge">جديد</div>
+                        </div>
+                        <div class="book-info">
+                            <h4>دليل تصميم المناهج اللامنهجية</h4>
+                            <p>إرشادات عملية لتصميم أنشطة تفاعلية تعزز التفكير الإبداعي لدى الطلاب.</p>
+                            <div class="book-footer">
+                                <span class="downloads"><i data-lucide="download-cloud"></i> 1,240 تحميل</span>
+                                <button class="btn-download"><i data-lucide="download"></i> تحميل</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Book 2 -->
+                    <div class="book-card glass-card">
+                        <div class="book-cover doc-cover">
+                            <i data-lucide="file-text" class="book-icon"></i>
+                        </div>
+                        <div class="book-info">
+                            <h4>دراسة حول أثر الذكاء الاصطناعي في التعليم</h4>
+                            <p>بحث أكاديمي يستعرض نتائج توظيف نماذج الذكاء الاصطناعي في الفصول الدراسية.</p>
+                            <div class="book-footer">
+                                <span class="downloads"><i data-lucide="download-cloud"></i> 850 تحميل</span>
+                                <button class="btn-download"><i data-lucide="download"></i> تحميل</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Book 3 -->
+                    <div class="book-card glass-card">
+                        <div class="book-cover tools-cover">
+                            <i data-lucide="sliders" class="book-icon"></i>
+                        </div>
+                        <div class="book-info">
+                            <h4>حقيبة أدوات المعلم الرقمية</h4>
+                            <p>مجموعة أدوات وتطبيقات متكاملة للمعلمين لتنظيم وإدارة الأنشطة والتقييمات.</p>
+                            <div class="book-footer">
+                                <span class="downloads"><i data-lucide="download-cloud"></i> 3,110 تحميل</span>
+                                <button class="btn-download"><i data-lucide="download"></i> تحميل</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Navigation / Pagination Slider Dots -->
+    <div class="bottom-pagination">
+        <div class="dots-wrapper">
+            <a href="index.html" class="pagination-dot" data-index="0" aria-label="الصفحة 1"></a>
+            <a href="about.html" class="pagination-dot" data-index="1" aria-label="الصفحة 2"></a>
+            <a href="projects.html" class="pagination-dot" data-index="2" aria-label="الصفحة 3"></a>
+            <a href="chatbot.html" class="pagination-dot" data-index="3" aria-label="الصفحة 4"></a>
+            <a href="library.html" class="pagination-dot active" data-index="4" aria-label="الصفحة 5"></a>
+            <a href="achievements.html" class="pagination-dot" data-index="5" aria-label="الصفحة 6"></a>
+            <a href="gallery.html" class="pagination-dot" data-index="6" aria-label="الصفحة 7"></a>
+            <a href="contact.html" class="pagination-dot" data-index="7" aria-label="الصفحة 8"></a>
+        </div>
+    </div>
+
+    <!-- Arrow Navigation Buttons (Bottom Right) -->
+    <div class="arrow-navigation">
+        <a href="chatbot.html" class="nav-arrow prev-arrow" aria-label="السابق">
+            <i data-lucide="chevron-right"></i>
+        </a>
+        <a href="achievements.html" class="nav-arrow next-arrow" aria-label="التالي">
+            <i data-lucide="chevron-left"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
